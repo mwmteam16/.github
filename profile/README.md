@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mwmteam16/.github/main/profile/logo.png" alt="Team 16 logo" width="180" />
-</p>
-
 # Team 16 — Make What Matters
 
 World Studios / Ashoka
